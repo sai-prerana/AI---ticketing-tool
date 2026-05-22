@@ -1,0 +1,17 @@
+{
+  "emailNotification": {
+    "channel": "email",
+    "event": "ticket.created",
+    "payload": {
+      "subject": "New Ticket Created",
+      "body": "A new support ticket has been created."
+    }
+  },
+  "inAppNotification": {
+    "channel": "in_app",
+    "event": "ticket.assigned",
+    "payload": {
+      "message": "A ticket has been assigned to you."
+    }
+  }
+}

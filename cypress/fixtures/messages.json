@@ -1,0 +1,17 @@
+{
+  "userMessage": {
+    "content": "I cannot login to my account. I keep getting an error.",
+    "contentType": "text",
+    "senderType": "customer"
+  },
+  "agentMessage": {
+    "content": "I can help you with that. Can you tell me what error you see?",
+    "contentType": "text",
+    "senderType": "agent"
+  },
+  "aiMessage": {
+    "content": "I understand you are having login issues. Let me check your account.",
+    "contentType": "text",
+    "senderType": "ai"
+  }
+}

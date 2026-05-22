@@ -1,0 +1,11 @@
+{
+  "validSession": {
+    "externalUserId": "ext_user_123",
+    "displayName": "External User",
+    "email": "external@customer.com",
+    "metadata": {
+      "plan": "premium",
+      "company": "Acme Corp"
+    }
+  }
+}

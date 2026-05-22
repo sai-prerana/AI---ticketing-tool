@@ -1,0 +1,23 @@
+{
+  "validUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john@example.com",
+    "password": "StrongPassword123!",
+    "role": "support_agent"
+  },
+  "adminUser": {
+    "firstName": "Admin",
+    "lastName": "User",
+    "email": "admin@example.com",
+    "password": "AdminPassword123!",
+    "role": "super_admin"
+  },
+  "projectAdmin": {
+    "firstName": "Project",
+    "lastName": "Admin",
+    "email": "projectadmin@example.com",
+    "password": "ProjectAdmin123!",
+    "role": "project_admin"
+  }
+}

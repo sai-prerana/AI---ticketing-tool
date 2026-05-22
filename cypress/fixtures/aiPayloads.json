@@ -1,0 +1,19 @@
+{
+  "respondPayload": {
+    "ticketId": "placeholder_ticket_id",
+    "context": "Customer cannot login"
+  },
+  "escalatePayload": {
+    "ticketId": "placeholder_ticket_id",
+    "reason": "Complex issue requiring human intervention",
+    "confidence": 0.3
+  },
+  "toolExecutePayload": {
+    "tool": "send_email",
+    "parameters": {
+      "to": "customer@example.com",
+      "subject": "Your ticket update",
+      "body": "We are looking into your issue."
+    }
+  }
+}

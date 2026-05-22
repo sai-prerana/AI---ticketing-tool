@@ -1,0 +1,16 @@
+{
+  "validProject": {
+    "name": "Test Project",
+    "slug": "test-project",
+    "ownerEmail": "admin@example.com",
+    "plan": "pro",
+    "seats": 10,
+    "branding": {
+      "logoUrl": "https://example.com/logo.png",
+      "primaryColor": "#3B82F6",
+      "accentColor": "#10B981",
+      "chatTitle": "Support Chat"
+    },
+    "domainWhitelist": ["example.com"]
+  }
+}

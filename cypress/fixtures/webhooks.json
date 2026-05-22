@@ -1,0 +1,10 @@
+{
+  "validWebhook": {
+    "url": "https://webhook.site/test-endpoint",
+    "events": ["ticket.created", "ticket.closed"]
+  },
+  "allEventsWebhook": {
+    "url": "https://webhook.site/all-events",
+    "events": ["ticket.created", "ticket.updated", "ticket.assigned", "ticket.closed", "ticket.escalated"]
+  }
+}

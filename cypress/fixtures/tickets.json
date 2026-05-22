@@ -1,0 +1,14 @@
+{
+  "validTicket": {
+    "subject": "Cannot login to my account",
+    "category": "authentication",
+    "priority": "high",
+    "tags": ["login", "urgent"]
+  },
+  "lowPriorityTicket": {
+    "subject": "Feature request - dark mode",
+    "category": "feature_request",
+    "priority": "low",
+    "tags": ["ui", "enhancement"]
+  }
+}
